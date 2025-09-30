@@ -1,0 +1,63 @@
+{
+  "term": "Spring",
+  "year": "2016",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Biology"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Biochemistry"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Structural Biology"
+    ],
+    [
+      "Science",
+      "Chemistry"
+    ]
+  ],
+  "legacy_uid": "48209c36-f500-a3ef-6039-774dbc84acbf",
+  "instructors": {
+    "content": [
+      "21ec2a54-3f62-7930-3f0c-ff1f2f28d14a",
+      "4ca7dd0f-d3bf-5139-1edd-bfc2d449ea89"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "ca743816-abd0-bff6-48c7-ead87a38d087",
+    "website": "5-08j-biological-chemistry-ii-spring-2016"
+  },
+  "course_title": "Biological Chemistry II",
+  "hide_download": true,
+  "course_description": "This course is an advanced treatment of biochemical mechanisms that underlie biological processes. Topics include macromolecular machines such as the ribosome, the proteasome, fatty acid synthases as a paradigm for polyketide synthases and non-ribosomal polypeptide synthases, and polymerases. Emphasis will be given to the experimental methods used to unravel how these processes fit into the cellular context as well as the coordinated regulation of these processes.\n",
+  "department_numbers": [
+    "5",
+    "7"
+  ],
+  "extra_course_numbers": "7.08J,7.80",
+  "primary_course_number": "5.08J",
+  "course_image_thumbnail": {
+    "content": "3f54b7c5-d8bb-dbba-2bfa-bd3bc0344fd0",
+    "website": "5-08j-biological-chemistry-ii-spring-2016"
+  },
+  "hide_download_original": null,
+  "learning_resource_types": [
+    "Lecture Videos",
+    "Problem-solving Videos",
+    "Problem Sets with Solutions",
+    "Exams with Solutions"
+  ],
+  "site_uid": "dae57a71-b0da-4790-ac71-edb635c191b6",
+  "site_short_id": "5.08j-spring-2016",
+  "site_url_path": "courses/5-08j-biological-chemistry-ii-spring-2016",
+  "title": "Course Metadata"
+}

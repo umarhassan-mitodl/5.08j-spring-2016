@@ -4,8 +4,6 @@ description: ''
 file: /courses/5-08j-biological-chemistry-ii-spring-2016/ef9c6c5c820dc3cf2b871d1eb856ea1e_MIT5_08jS16ps2.pdf
 file_size: 278546
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

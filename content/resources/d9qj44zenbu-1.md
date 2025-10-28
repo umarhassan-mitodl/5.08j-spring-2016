@@ -4,8 +4,6 @@ description: ''
 file: /courses/5-08j-biological-chemistry-ii-spring-2016/3e59d0d992382c9ecf85cd8883c73e2f_D9QJ44zENbU.pdf
 file_size: 57479
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

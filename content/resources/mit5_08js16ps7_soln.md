@@ -4,8 +4,6 @@ description: ''
 file: /courses/5-08j-biological-chemistry-ii-spring-2016/ba248257abacd06ab202d8af1e9657f4_MIT5_08jS16ps7_soln.pdf
 file_size: 1049384
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

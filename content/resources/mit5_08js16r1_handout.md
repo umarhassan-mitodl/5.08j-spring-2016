@@ -4,8 +4,6 @@ description: ''
 file: /courses/5-08j-biological-chemistry-ii-spring-2016/2a6f01339e437ed12f316e4391234f6f_MIT5_08jS16r1_handout.pdf
 file_size: 407274
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Videos
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

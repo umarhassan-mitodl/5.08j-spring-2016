@@ -37,7 +37,6 @@
     "website": "5-08j-biological-chemistry-ii-spring-2016"
   },
   "course_title": "Biological Chemistry II",
-  "hide_download": true,
   "course_description": "This course is an advanced treatment of biochemical mechanisms that underlie biological processes. Topics include macromolecular machines such as the ribosome, the proteasome, fatty acid synthases as a paradigm for polyketide synthases and non-ribosomal polypeptide synthases, and polymerases. Emphasis will be given to the experimental methods used to unravel how these processes fit into the cellular context as well as the coordinated regulation of these processes.\n",
   "department_numbers": [
     "5",
@@ -49,7 +48,6 @@
     "content": "3f54b7c5-d8bb-dbba-2bfa-bd3bc0344fd0",
     "website": "5-08j-biological-chemistry-ii-spring-2016"
   },
-  "hide_download_original": null,
   "learning_resource_types": [
     "Lecture Videos",
     "Problem-solving Videos",

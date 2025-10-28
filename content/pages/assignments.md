@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section contains selected problem sets and solution keys.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection
